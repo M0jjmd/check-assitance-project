@@ -1,0 +1,92 @@
+#container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+    padding: 2rem;
+    max-width: 600px;
+    margin: 0 auto;
+    font-family: Arial, sans-serif;
+}
+
+#form {
+    display: flex;
+    gap: 0.5rem;
+    width: 100%;
+}
+
+#input-alumne {
+    flex: 1;
+    padding: 0.5rem;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+#btn-afegir {
+    background: #555;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    padding: 0.5rem 1rem;
+}
+
+#views {
+    display: flex;
+    justify-content: center;
+    gap: 0.5rem;
+}
+
+#views button {
+    background: #ddd;
+    border: none;
+    border-radius: 4px;
+    padding: 0.4rem 0.8rem;
+}
+
+#llista {
+    list-style: none;
+    width: 100%;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+#alumne-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    padding: 0.5rem 0.8rem;
+}
+
+#botons {
+    display: flex;
+    gap: 0.3rem;
+}
+
+#present {
+    background: #4caf50;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    padding: 0.4rem 0.8rem;
+}
+
+#absent {
+    background: #e53935;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    padding: 0.4rem 0.8rem;
+}
+
+#delete {
+    background: #777;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    padding: 0.4rem 0.8rem;
+}

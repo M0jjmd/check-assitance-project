@@ -1,0 +1,37 @@
+<div id="container">
+  <h1>Gestor d'assistència</h1>
+
+  <div id="form">
+    <input id="input-alumne" type="text" [(ngModel)]="newStudent" placeholder="Nom complet de l'alumne" />
+    <button id="btn-afegir" (click)="afegirAlumne()">Afegir</button>
+  </div>
+
+  <div id="views">
+    <button id="btn-tots" (click)="view = 'all'">Tots</button>
+    <button id="btn-presents" (click)="view = 'present'">Presents</button>
+    <button id="btn-absents" (click)="view = 'absent'">Absents</button>
+  </div>
+
+  <ul id="llista">
+    @for (alumne of alumnesFiltrats; track alumne.name) {
+    <li id="alumne-item">
+      <span>{{ alumne.name }}</span>
+
+      <div id="botons">
+        @if (alumne.state === 'none') {
+        <button id="present" (click)="marcarPresent(alumne)">Present</button>
+        <button id="absent" (click)="marcarAbsent(alumne)">Absent</button>
+        }
+        @else if (alumne.state === 'present') {
+        <button id="absent" (click)="marcarAbsent(alumne)">Marcar absent</button>
+        }
+        @else if (alumne.state === 'absent') {
+        <button id="present" (click)="marcarPresent(alumne)">Marcar present</button>
+        }
+
+        <button id="delete" (click)="esborrarAlumne(alumne)">Esborrar</button>
+      </div>
+    </li>
+    }
+  </ul>
+</div>
